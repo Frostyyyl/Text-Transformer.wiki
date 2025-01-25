@@ -2,21 +2,24 @@
 
 W trakcie pierwszego tygodnia:
 - wprowadziliśmy Github Actions Workflow,
-- zaimplementowaliśmy wzorzec projektowy "Decorator",
-- dodaliśmy z "Product Bakclogu": inverse, lower, upper, remove duplicate, expand i shorten, capitalize
+- zastosowaliśmy wzorzec projektowy "Decorator",
+- wykonaliśmy zadania z "Product Backlogu" dotyczące transformacji: inverse, lower, upper, capitalize, remove_duplicates, abbreviate, expand_shortcuts oraz numbers_to_text
 
 W trakcie drugiego tygodnia:
-- poprawiliśmy inverse z uwzględnieniem miejsc wielkich liter,
-- zrobiliśmy diagram UML
+- poprawiliśmy inverse z uwzględnieniem zachowania miejsc wielkich liter,
+- zaprojektowaliśmy diagram UML
 
-W trakcie trzeciego tygodnia zrobiliśmy:
+W trakcie trzeciego tygodnia:
 - dodaliśmy opisy funkcji,
-- zrobiliśmy dokumentacje,
-- poprawiliśmy implementacje wzorca projektowego,
+- stworzyliśmy dokumentację,
+- poprawiliśmy implementację wzorca projektowego,
 - dodaliśmy tag wersji
 
-W trakcie ostatniego tygodnia dopięliśmy sprint dodając do projektu zdjęcia diagramów i aktualizując plik do automatycznego budowania.
+W trakcie ostatniego tygodnia dopięliśmy sprint dodając do projektu zdjęcia diagramów oraz aktualizując plik ciągłej integracji.
+
+Do poprawy (działania naprawcze):
+- wprowadzenie automatycznego budowania
 
 Uwagi członków:
-- pisanie kodu w takim samym stylu
-- większa koncentracja na najważniejszych zadaniach
+- zachowanie identycznego stylu w trakcie pisania kodu
+- skupienie na najważniejszych zadaniach
